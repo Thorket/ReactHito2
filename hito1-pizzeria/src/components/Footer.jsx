@@ -1,0 +1,14 @@
+import React from "react";
+
+const Footer = () => {
+  return (
+    <footer className="bg-dark text-white text-center py-3">
+      <p className="mb-0">
+        © 2021 - Pizzería Mamma Mia! - Todos los derechos reservados
+      </p>{" "}
+      {/* [cite: 120] */}
+    </footer>
+  );
+};
+
+export default Footer;
